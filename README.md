@@ -24,4 +24,4 @@ Built with WebKit and designed to keep resource usage remarkably low, Glass Brow
 
 <img width="1288" height="742" alt="image" src="https://github.com/user-attachments/assets/19060ade-77b8-4eb6-ad5a-ca907f13c60c" />
 
-**Glass Browser — Lightweight by design. Different by nature.**
+**Glass Browser is an independent hobby project.**
