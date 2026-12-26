@@ -22,6 +22,6 @@ Its philosophy is simple: **less resource consumption, more functionality, and a
 
 Built with WebKit and designed to keep resource usage remarkably low, Glass Browser offers a distinctive alternative to conventional Windows browsers.
 
-<img width="1288" height="742" alt="image" src="https://github.com/user-attachments/assets/19060ade-77b8-4eb6-ad5a-ca907f13c60c" />
+<img width="1264" height="756" alt="image" src="https://github.com/user-attachments/assets/fd48f686-858e-42dd-a645-7bdd9dfa73ca" />
 
 **Glass Browser is an independent hobby project.**
